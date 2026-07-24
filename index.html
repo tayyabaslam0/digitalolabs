@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Digitalo Labs — AI Systems for Modern Businesses</title>
+<meta name="description" content="Digitalo Labs builds AI voice receptionists, lead automation, and custom AI tools that help businesses stop missing leads — available 24/7.">
+
+<meta property="og:title" content="Digitalo Labs — AI Systems for Modern Businesses">
+<meta property="og:description" content="AI voice receptionists, lead automation, and custom AI tools built for modern businesses.">
+<meta property="og:image" content="/assets/logo.png">
+<meta property="og:type" content="website">
+
+<link rel="icon" type="image/png" href="/assets/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+
+<!-- ===== NAV ===== -->
+<header class="nav" id="nav">
+  <div class="container nav__inner">
+    <a href="#top" class="nav__brand" aria-label="Digitalo Labs home">
+      <span class="logo-mark" aria-hidden="true">
+        <svg viewBox="0 0 61 56" xmlns="http://www.w3.org/2000/svg">
+          <path fill="currentColor" d="M15,0 L33,0 A28,28 0 0 1 33,56 L15,56 Q8,56 8,50 L8,6 Q8,0 15,0 Z"/>
+        </svg>
+      </span>
+      <span class="nav__brand-text">Digitalo Labs</span>
+    </a>
+
+    <nav class="nav__links" id="navLinks" aria-label="Primary">
+      <a href="#services">Services</a>
+      <a href="#why-us">Why Us</a>
+      <a href="#process">Process</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="nav__actions">
+      <a href="#contact" class="btn btn--primary btn--sm">Get Started</a>
+      <button class="nav__toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="navLinks">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ===== HERO ===== -->
+  <section class="hero">
+    <div class="hero__bg" aria-hidden="true"></div>
+    <div class="container hero__inner">
+      <div class="hero__content">
+        <p class="eyebrow">AI SYSTEMS FOR MODERN BUSINESS</p>
+        <h1 class="hero__title">Your Business,<br>Fully Automated.</h1>
+        <p class="hero__subtitle">We build AI voice receptionists and automation systems that answer, qualify, and follow up — so you never lose another lead.</p>
+
+        <div class="hero__ctas">
+          <a href="#contact" class="btn btn--primary">Start Automating</a>
+          <a href="https://wa.me/923258033122" target="_blank" rel="noopener" class="btn btn--outline">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M17.6 14.2c-.3-.2-1.7-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.7 1-.9 1.2-.2.2-.3.2-.6.1-.3-.2-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6.1-.1.3-.3.4-.5.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5C10 8.6 9.5 7.4 9.3 7c-.2-.4-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3.1 4.9 4.3.7.3 1.2.5 1.6.6.7.2 1.3.2 1.8.1.5-.1 1.7-.7 1.9-1.4.2-.7.2-1.2.2-1.4-.1-.1-.3-.2-.6-.3z" fill="currentColor"/><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2z" stroke="currentColor" stroke-width="1.5"/></svg>
+            Chat on WhatsApp
+          </a>
+        </div>
+
+        <div class="hero__stats">
+          <div class="stat-chip">2 SEC RESPONSE</div>
+          <div class="stat-chip">24/7 AVAILABILITY</div>
+          <div class="stat-chip">ZERO MISSED LEADS</div>
+        </div>
+      </div>
+
+      <div class="hero__visual" aria-hidden="true">
+        <div class="chat-card">
+          <div class="chat-card__header">
+            <div class="chat-avatar">AI<span class="chat-avatar__dot"></span></div>
+            <div>
+              <p class="chat-card__title">Digitalo AI — Voice Assistant</p>
+              <p class="chat-card__subtitle">Answering calls in real-time</p>
+            </div>
+          </div>
+          <div class="chat-card__divider"></div>
+          <div class="chat-card__body" id="chatBody">
+            <div class="bubble bubble--in">Hi, do you have any slots this week?</div>
+            <div class="bubble bubble--out">Yes! Tuesday 3 PM or Thursday 11 AM — which works best?</div>
+            <div class="bubble bubble--in">Thursday works great.</div>
+            <div class="bubble bubble--out">You're booked for Thursday 11 AM. Confirmation sent instantly.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SERVICES ===== -->
+  <section class="section" id="services">
+    <div class="container">
+      <p class="eyebrow eyebrow--dark">WHAT WE BUILD FOR YOU</p>
+      <h2 class="section__title">Services built to save you time.</h2>
+      <p class="section__subtitle">Every system is built around your business — not a generic template.</p>
+
+      <div class="grid grid--3 reveal-group">
+        <article class="card reveal">
+          <div class="card__icon">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M12 2a3 3 0 0 0-3 3v6a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3z" stroke="currentColor" stroke-width="1.6"/><path d="M19 10v1a7 7 0 0 1-14 0v-1M12 18v3M9 21h6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+          </div>
+          <h3>AI Voice Receptionist</h3>
+          <p>Never miss a call again. Our AI answers, qualifies, and books appointments around the clock.</p>
+        </article>
+
+        <article class="card reveal">
+          <div class="card__icon">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M9 11l3 3L22 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h11" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+          </div>
+          <h3>Lead Qualification &amp; Booking</h3>
+          <p>Every lead gets qualified and scheduled instantly — no manual back-and-forth.</p>
+        </article>
+
+        <article class="card reveal">
+          <div class="card__icon">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+          </div>
+          <h3>24/7 Customer Support</h3>
+          <p>Round-the-clock AI support that handles FAQs, orders, and common requests.</p>
+        </article>
+
+        <article class="card reveal">
+          <div class="card__icon">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M4 4v16h16" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path d="M7 15l4-5 3 3 5-7" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <h3>CRM &amp; Follow-Up Automation</h3>
+          <p>Automated follow-ups that keep leads warm until they're ready to buy.</p>
+        </article>
+
+        <article class="card reveal">
+          <div class="card__icon">
+            <svg viewBox="0 0 24 24" fill="none"><rect x="3" y="4" width="18" height="13" rx="2" stroke="currentColor" stroke-width="1.6"/><path d="M8 21h8M12 17v4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+          </div>
+          <h3>Custom Web Presence</h3>
+          <p>A fast, modern website built to turn visitors into clients.</p>
+        </article>
+
+        <article class="card reveal">
+          <div class="card__icon">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M12 2l2.2 4.5L19 8l-3.5 3.4.8 4.8L12 14l-4.3 2.2.8-4.8L5 8l4.8-1.5L12 2z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+          </div>
+          <h3>Custom AI Tools</h3>
+          <p>Bespoke AI systems built around your specific workflow and business.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== WHY US ===== -->
+  <section class="section section--dark" id="why-us">
+    <div class="container">
+      <p class="eyebrow">WHY BUSINESSES CHOOSE US</p>
+      <h2 class="section__title section__title--light">Built for premium results, not shortcuts.</h2>
+
+      <div class="grid grid--4 reveal-group">
+        <div class="value reveal">
+          <span class="value__num">01</span>
+          <h3>Premium Quality</h3>
+          <p>Every system is built and tested to a professional standard, not a template.</p>
+        </div>
+        <div class="value reveal">
+          <span class="value__num">02</span>
+          <h3>Fast Turnaround</h3>
+          <p>Most projects go from first call to live system within days, not months.</p>
+        </div>
+        <div class="value reveal">
+          <span class="value__num">03</span>
+          <h3>Built Around You</h3>
+          <p>No generic bots — every AI tool is trained on your business, tone, and process.</p>
+        </div>
+        <div class="value reveal">
+          <span class="value__num">04</span>
+          <h3>Ongoing Support</h3>
+          <p>We don't disappear after launch. We monitor, refine, and support your systems.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PROCESS ===== -->
+  <section class="section" id="process">
+    <div class="container">
+      <p class="eyebrow eyebrow--dark">HOW IT WORKS</p>
+      <h2 class="section__title">From first call to live system.</h2>
+
+      <div class="process reveal-group">
+        <div class="process__step reveal">
+          <div class="process__num">1</div>
+          <h3>Discovery Call</h3>
+          <p>We learn your business, your goals, and where you're losing time or leads.</p>
+        </div>
+        <div class="process__step reveal">
+          <div class="process__num">2</div>
+          <h3>Custom Build</h3>
+          <p>We design and build the AI system or website specifically for your workflow.</p>
+        </div>
+        <div class="process__step reveal">
+          <div class="process__num">3</div>
+          <h3>Testing &amp; Training</h3>
+          <p>We test every scenario and fine-tune responses before going live.</p>
+        </div>
+        <div class="process__step reveal">
+          <div class="process__num">4</div>
+          <h3>Launch &amp; Support</h3>
+          <p>Your system goes live, and we stay on to monitor and improve it.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CTA BAND ===== -->
+  <section class="cta-band">
+    <div class="container cta-band__inner">
+      <h2>Ready to stop losing leads?</h2>
+      <p>Let's build a system that works for your business — around the clock.</p>
+      <div class="hero__ctas">
+        <a href="#contact" class="btn btn--light">Get Free Consultation</a>
+        <a href="https://wa.me/923258033122" target="_blank" rel="noopener" class="btn btn--outline-light">Message on WhatsApp</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section class="section" id="contact">
+    <div class="container">
+      <p class="eyebrow eyebrow--dark">GET IN TOUCH</p>
+      <h2 class="section__title">Let's talk about your business.</h2>
+      <p class="section__subtitle">Fill out the form or reach us directly — we usually reply within a few hours.</p>
+
+      <div class="contact-grid">
+        <form class="contact-form" id="contactForm" novalidate>
+          <!-- Honeypot field: hidden from real users, catches simple bots -->
+          <div class="hp-field" aria-hidden="true">
+            <label for="company_website">Leave this field empty</label>
+            <input type="text" id="company_website" name="company_website" tabindex="-1" autocomplete="off">
+          </div>
+
+          <div class="form-row">
+            <label for="name">Full Name</label>
+            <input type="text" id="name" name="name" required placeholder="Your name">
+          </div>
+
+          <div class="form-row">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" required placeholder="you@company.com">
+          </div>
+
+          <div class="form-row">
+            <label for="phone">Phone / WhatsApp (optional)</label>
+            <input type="tel" id="phone" name="phone" placeholder="+1 234 567 8900">
+          </div>
+
+          <div class="form-row">
+            <label for="service">Interested In</label>
+            <select id="service" name="service">
+              <option value="">Select a service</option>
+              <option>AI Voice Receptionist</option>
+              <option>Lead Qualification & Booking</option>
+              <option>24/7 Customer Support</option>
+              <option>CRM & Follow-Up Automation</option>
+              <option>Custom Web Presence</option>
+              <option>Custom AI Tools</option>
+              <option>Not sure yet</option>
+            </select>
+          </div>
+
+          <div class="form-row">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="4" required placeholder="Tell us a bit about your business and what you need help with."></textarea>
+          </div>
+
+          <button type="submit" class="btn btn--primary btn--full" id="submitBtn">Send Message</button>
+          <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+        </form>
+
+        <div class="contact-direct">
+          <div class="contact-direct__card">
+            <h3>Prefer to message directly?</h3>
+            <a href="https://wa.me/923258033122" target="_blank" rel="noopener" class="contact-link">
+              <span class="contact-link__icon">
+                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M17.6 14.2c-.3-.2-1.7-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.7 1-.9 1.2-.2.2-.3.2-.6.1-.3-.2-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6.1-.1.3-.3.4-.5.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5C10 8.6 9.5 7.4 9.3 7c-.2-.4-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3.1 4.9 4.3.7.3 1.2.5 1.6.6.7.2 1.3.2 1.8.1.5-.1 1.7-.7 1.9-1.4.2-.7.2-1.2.2-1.4-.1-.1-.3-.2-.6-.3z" fill="currentColor"/><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2z" stroke="currentColor" stroke-width="1.5"/></svg>
+              </span>
+              <span>
+                <strong>WhatsApp</strong>
+                <small>+92 325 8033122</small>
+              </span>
+            </a>
+            <a href="mailto:digitalolabs@gmail.com" class="contact-link">
+              <span class="contact-link__icon">
+                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2" stroke="currentColor" stroke-width="1.6"/><path d="M3 7l9 6 9-6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+              <span>
+                <strong>Email</strong>
+                <small>digitalolabs@gmail.com</small>
+              </span>
+            </a>
+            <div class="contact-direct__note">
+              <p>We typically respond within a few hours — often much faster.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ===== FOOTER ===== -->
+<footer class="footer">
+  <div class="container footer__inner">
+    <a href="#top" class="nav__brand" aria-label="Digitalo Labs home">
+      <span class="logo-mark" aria-hidden="true">
+        <svg viewBox="0 0 61 56" xmlns="http://www.w3.org/2000/svg">
+          <path fill="currentColor" d="M15,0 L33,0 A28,28 0 0 1 33,56 L15,56 Q8,56 8,50 L8,6 Q8,0 15,0 Z"/>
+        </svg>
+      </span>
+      <span class="nav__brand-text">Digitalo Labs</span>
+    </a>
+    <p class="footer__tagline">AI systems for modern businesses.</p>
+
+    <nav class="footer__links" aria-label="Footer">
+      <a href="#services">Services</a>
+      <a href="#why-us">Why Us</a>
+      <a href="#process">Process</a>
+      <a href="#contact">Contact</a>
+      <a href="https://instagram.com/digitalolabs" target="_blank" rel="noopener">Instagram</a>
+    </nav>
+
+    <p class="footer__copy">&copy; <span id="year"></span> Digitalo Labs. All rights reserved.</p>
+  </div>
+</footer>
+
+<script src="/script.js"></script>
+</body>
+</html>
